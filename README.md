@@ -24,16 +24,7 @@
 
 
 
-
-<p align="center">
-  <a href="https://github.com/Vinicodeze">
-    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Vinicodeze&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  </a>
-
-  <a href="https://github.com/Vinicodeze">
-    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Vinicodeze&layout=compact&langs_count=7&theme=tokyonight"/>
-  </a>
-</p>
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Vinicodeze&langs_count=5)
 
 
 
